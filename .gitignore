@@ -1,0 +1,8 @@
+﻿.cache
+**/.cache
+.env
+**/.env
+**/__pycache__/
+**/venv/
+**/.venv/
+*.py[cod]

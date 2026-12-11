@@ -1,0 +1,8 @@
+flask
+spotipy>=2.25
+python-dotenv
+requests
+numpy
+pandas
+scikit-learn
+pyarrow

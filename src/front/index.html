@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d12">
+  <title>AlgoRitmo</title>
+  <link rel="stylesheet" href="/front/style.css">
+</head>
+
+<body>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Sua música, no seu ritmo</p>
+      <h1>Uma playlist feita para <span>você.</span></h1>
+      <p class="intro">Conecte sua conta do Spotify e receba uma seleção de faixas baseada no que você realmente escuta.
+      </p>
+      <div class="steps">
+        <div class="step"><span class="step-number">1</span> Analisamos suas músicas recentes</div>
+        <div class="step"><span class="step-number">2</span> Encontramos sons próximos do seu gosto</div>
+        <div class="step"><span class="step-number">3</span> Criamos uma playlist direto no Spotify</div>
+      </div>
+    </section>
+    <section>
+      <form id="f" action="/login" method="get">
+        <h2>Comece agora</h2>
+        <p>Use o mesmo e-mail da sua conta Spotify para conectar e gerar sua playlist.</p>
+        <label for="email">E-mail do Spotify</label>
+        <input id="email" type="email" name="email" placeholder="voce@exemplo.com" autocomplete="email" required>
+        <button type="submit">Conectar e gerar playlist <span aria-hidden="true">→</span></button>
+        <div class="helper">Você será redirecionado para autorizar o acesso com segurança.</div>
+        <p id="msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script src="/front/script.js" defer></script>
+</body>
+
+</html>
